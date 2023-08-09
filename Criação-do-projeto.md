@@ -12,7 +12,9 @@ python -m django startproject nextitasks .
 
 !Atenção nessa parte!
 Quando você inicia o servidor o terminal fica inacessível, ou seja, você não consegue digitar comandos nele, para encerrar o servidor e voltar a ter acesso aos comandos você tem que realizar a combinação CTRL+C para encerrar e quando terminar de digitar os comandos e quiser rodar a aplicação novamente digite o comando novamente
-```python manage.py runserver```
+```
+python manage.py runserver
+```
 
 Com isso vai ser aberto o servidor django e você já pode acessar ele pelo [link](http://127.0.0.1:8000/)
 
@@ -41,4 +43,4 @@ python manage.py createsuperuser
 ```
 > Após isso você vai responder algumas perguntas para a criação do usuario, você pode deixar o campo email em brando e dar apenas um enter
 
-Agora rode o [servidor] novamente para e [acesse](http://127.0.0.1:8000/admin)
+Agora rode o [servidor]() novamente para e [acesse](http://127.0.0.1:8000/admin)
