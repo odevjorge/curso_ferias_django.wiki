@@ -43,4 +43,4 @@ python manage.py createsuperuser
 ```
 > Após isso você vai responder algumas perguntas para a criação do usuario, você pode deixar o campo email em brando e dar apenas um enter
 
-Agora rode o [servidor]() novamente para e [acesse](http://127.0.0.1:8000/admin)
+Agora rode o [servidor](https://github.com/odevjorge/curso_ferias_django/wiki/Cria%C3%A7%C3%A3o-do-projeto#abrir-o-servidor) novamente para e [acesse](http://127.0.0.1:8000/admin)
