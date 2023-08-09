@@ -96,4 +96,4 @@ Logo em seguida deve aparecer:
 pip install django
 ```
 
-Com isso o django já vai estar instalado no seu ambiente virtual e você pode ir para o PROXIMOTOPICO
+Com isso o django já vai estar instalado no seu ambiente virtual e você pode ir para o [próximo tópico](https://github.com/odevjorge/curso_ferias_django/wiki/Cria%C3%A7%C3%A3o-do-projeto)
