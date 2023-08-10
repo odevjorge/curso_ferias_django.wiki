@@ -1,2 +1,1 @@
-### Duvidas entre em contato comigo por:
-[Telegram](https://t.me/odevjorge)
+### Duvidas entre em contato comigo pelo [Telegram](https://t.me/odevjorge)
