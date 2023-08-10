@@ -92,6 +92,8 @@ A estrutura final vai ficar assim:
 
 Se você acessar o [servidor do django](https://github.com/odevjorge/curso_ferias_django/wiki/Cria%C3%A7%C3%A3o-do-projeto#abrir-o-servidor) nesse momento você deve ver somente uma tela escrito hello world em negrito.
 
+## Explicação e resumo
+
 O que fizemos foi o seguinte:
 - Criamos o app web e configuramos ele dentro do INSTALLED_APPS no arquivo settings.py para o django conseguir 'enxergar' ele.
 - Dentro do arquivo url.py localizado na pasta nextitasks a gente criou uma url vazia por isso que dentro o path() a gente tem um "" sem nada dentro. Então quando alguém entrar no '/' do site. vai ser apontado para o arquivo de urls.py que esta localizado em web/urls.py.
